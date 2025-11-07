@@ -10,7 +10,7 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Hello world!");
 
-        // Exercice 2 - Lecture de colelction et gestion de NullPointerException avec try-with-ressources
+        // Exercice 3 - créer une exception personnalisée
         List<Integer> numbers = new ArrayList<>();
         
         // Simuler une erreur avec une liste vide
@@ -33,6 +33,12 @@ public class Main {
 
     }
 
+    /**
+     * Méthode pour retourner la valeur maximale d'une liste d'entiers
+     * @param liste
+     * @return L'entier maximal de la liste
+     * @throws EmptyCollectionException Exception personnalisée pour gérer l'exception de liste vide
+     */
     public static Integer getMax(List<Integer> liste) throws EmptyCollectionException {
         if (liste.size() == 0) {
             throw new EmptyCollectionException("Liste vide");
