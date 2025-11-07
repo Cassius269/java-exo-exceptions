@@ -1,0 +1,3 @@
+Manger
+Boire
+Dormir
